@@ -47,10 +47,10 @@ For the connections, you will need some extra components, as the DTR pin from th
 	GND on Programmer -> common GND on pIoT board
 	VCC on Programmer -> common Vcc on pIoT board
 	
-	PIN 1 PC6   -> 22pF cap
-	22pF cap    -> DTR
-	PIN 1 PC6   -> 10Ko res
-	10Ko res    -> VCC on Programmer
+	PIN 1 PC6   -> 100nF cap
+	100nF cap   -> DTR
+	PIN 1 PC6   -> 10KΩ res
+	10KΩ res    -> VCC on Programmer
 	
 	
-plus, I would also recommend a 10uF between Vcc and GND
+plus, I would also recommend a 10μF between Vcc and GND
