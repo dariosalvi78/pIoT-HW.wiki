@@ -30,6 +30,20 @@ Power connections
     PIN 1 GND   -> GND
     PIN 2 VCC   -> 3V
 
+Optional: for energy savings, the NRF24 module can be powered up/down by the MCU. Using a NPN transistor like the cheap BC547 and a digital pin (eg digital pin 8), the connection would be the following:
+
+    ATMEGA      -> BC547
+
+    PIN 14 PB0  -> Base
+
+    NRF24L01    -> BC547
+
+    PIN 1 GND   -> Collector
+
+    BC547       -> Power
+
+    Emitter     -> GND
+
 
 Programmer connections
 ----------------------
@@ -52,5 +66,3 @@ For the connections, you will need some extra components, as the DTR pin from th
 	PIN 1 PC6   -> 10KΩ res
 	10KΩ res    -> VCC on Programmer
 	
-	
-plus, I would also recommend a 10μF between Vcc and GND
