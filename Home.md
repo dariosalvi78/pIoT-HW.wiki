@@ -1,6 +1,3 @@
-# Hardware specifications of pIoT
+pIoT Hardware design,
 
-Contents:
-
-1. [connections schema](https://github.com/dariosalvi78/pIoT-HW/wiki/Connections)
-2. [bills of materials](https://github.com/dariosalvi78/pIoT-HW/wiki/Bills-of-materials)
+please consult the repository
